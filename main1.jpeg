@@ -1,0 +1,23 @@
+import pygame
+import sys
+import math
+
+# Initialize pygame
+pygame.init()
+
+# Screen dimensions
+WIDTH, HEIGHT = 1000, 400
+screen = pygame.display.set_mode((WIDTH, HEIGHT))
+pygame.display.set_caption("Animated Character Demo")
+
+# Main game loop
+running = True
+while running:
+        # Handle events
+        for event in pygame.event.get():
+                if event.type == pygame.QUIT:
+                    running = False
+        
+          pygame.display.flip()
+
+          pygame.quit()
